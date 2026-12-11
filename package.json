@@ -6,7 +6,7 @@
     "dist": "pnpm -F pgpvis-ui dist",
     "clean": "rm -f ./dist/*.tar.gz && pnpm -F pgpvis-ui clean"
   },
-  "packageManager": "pnpm@10.11.0+sha512.6540583f41cc5f628eb3d9773ecee802f4f9ef9923cc45b69890fb47991d4b092964694ec3a4f738a420c918a333062c8b925d312f42e4f0c263eb603551f977",
+  "packageManager": "pnpm@12.24.0+sha512.5f90f50a48aa40f01dc43bd3acb528922fd899d3b909015fdb23af73bb31c578f29ceb29be9a4d6f0146adb34206aac332796043cc5024b815ef76288cbac767",
   "pnpm": {
     "onlyBuiltDependencies": [
       "@swc/core",
